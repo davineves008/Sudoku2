@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sudoku</title>
+  <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- MAIN MENU -->
+    <section id="menu" class="screen center active">
+      <h1>Sudoku</h1>
+      <button id="btn-start" class="btn primary">Start</button>
+      <button id="btn-how" class="btn outline">How to Play</button>
+    </section>
+
+    <!-- HOW TO PLAY -->
+    <section id="how" class="screen center">
+      <h2>How to Play</h2>
+      <ol class="rules">
+        <li>The board has 9 rows, 9 columns and nine 3×3 boxes.</li>
+        <li>Place a number from 1 to 9 in every empty cell.</li>
+        <li>Each row, column and 3×3 box must contain every number exactly once.</li>
+        <li>Tap a cell, then tap a number. Wrong moves turn red.</li>
+        <li>The puzzle is solved when the board is full with no conflicts.</li>
+      </ol>
+      <button id="btn-how-start" class="btn primary">Start</button>
+      <button id="btn-how-back" class="btn outline">Back</button>
+    </section>
+
+    <!-- GAME -->
+    <section id="game" class="screen">
+      <header class="bar">
+        <span id="timer">00:01</span>
+        <button id="btn-pause" class="link">Pause</button>
+      </header>
+      <div id="board" class="board" role="grid" aria-label="Sudoku board"></div>
+      <div id="pad" class="pad"></div>
+      <button id="btn-erase" class="erase">Erase</button>
+
+      <div id="overlay" class="overlay hidden">
+        <div class="card">
+          <h2 id="overlay-title">Paused</h2>
+          <p id="overlay-text" class="sub"></p>
+          <button id="btn-resume" class="btn primary">Resume</button>
+          <button id="btn-new" class="btn outline">New Game</button>
+          <button id="btn-quit" class="btn outline">Main Menu</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
